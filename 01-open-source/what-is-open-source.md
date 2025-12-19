@@ -1,5 +1,34 @@
 # What Is Open Source and Why It Matters
 
+## Outcome (What you will get)
+- Clarity on why OS work is proof-of-work gold for freshers.
+- Checklist for evaluating project health before contributing.
+- Ethics reminders to stay professional in communities.
+
+## Mission (Do this now)
+1. Note why you want to contribute + target skill in workbook (10 min).
+2. Shortlist 3 repos (docs, UI, DevOps) and record activity signals (30 min).
+3. Join at least one community chat/forum and introduce yourself referencing proof stack (20 min).
+4. Create GitHub discussion/issue comment summarizing how you plan to contribute (15 min).
+**Stop Condition:** Three repos evaluated, intro posted, first issue/discussion comment live.
+
+## Output Checklist
+- [ ] Repo evaluation table with activity metrics.
+- [ ] Community intro message link/screenshot.
+- [ ] Issue/discussion comment showing intent.
+
+## Proof to Publish
+- Add evaluation table to tracker with “Decision: Work on X repo for docs/test”.
+- Share community intro screenshot via LinkedIn “Starting OSS sprint” post.
+
+## Common Mistakes
+- Picking dead repos because they had “good first issue” label once.
+- DM’ing maintainers without reading CONTRIBUTING docs.
+- Announcing contributions without linking issues or proof.
+- Treating AI output as final without manual review.
+
+## Deep Dive
+
 ## Why Freshers Should Care
 - **Transparent proof**: recruiters can see commits, comments, reviews—no guessing.
 - **Instant feedback**: maintainers correct you faster than most courses.

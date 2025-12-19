@@ -1,5 +1,34 @@
 # Programmer Tools
 
+## Outcome (What you will get)
+- Prioritized tooling for language + runtime + observability work.
+- Audit list to keep reproducible environments.
+- Ethics for sharing configs and avoiding pirated tooling.
+
+## Mission (Do this now)
+1. Copy tool list into README/Doc and mark Ready/Install/Optional (15 min).
+2. Install missing essentials (language toolchain, profiler, DB) and capture versions (45–60 min).
+3. Document setup scripts, `.editorconfig`, and formatters in repo (30 min).
+4. Share dev setup screenshot/video plus cost breakdown (10 min).
+**Stop Condition:** Audit completed with statuses + docs committed.
+
+## Output Checklist
+- [ ] Tool audit doc committed.
+- [ ] Dotfiles or setup script repo link.
+- [ ] Public post referencing stack + costs.
+
+## Proof to Publish
+- Add “Current dev environment” section to proof stack README.
+- Include screenshot/log of profiler/tracing tool in tracker.
+
+## Common Mistakes
+- Using outdated compilers or ignoring formatter configs.
+- Keeping configs private so reviewers can’t replicate.
+- Installing cracked IDEs—this kills trust immediately.
+- Forgetting to mention hardware limits when sharing instructions.
+
+## Deep Dive
+
 ## Languages & Runtimes
 - Choose one primary language (Go, Rust, Python, Java). Install via official package managers.
 - Secondary scripting language (Bash/Python) for automation.

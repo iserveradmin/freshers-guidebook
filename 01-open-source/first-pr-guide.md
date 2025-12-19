@@ -1,5 +1,36 @@
 # First Pull Request Guide
 
+## Outcome (What you will get)
+- Step-by-step checklist from fork to merge request.
+- Template-ready PR description with tests, screenshots, issue links.
+- Confidence responding to reviews and updating commits.
+
+## Mission (Do this now)
+1. Fork repo + sync branch per guide; record commands (20 min).
+2. Draft issue comment with plan + timeline before coding (10 min).
+3. Implement change + run tests; capture outputs (2–4 hrs).
+4. Fill PR template fully (summary, tests, screenshots, linked issues) (20 min).
+5. After review, summarize changes + push updates (variable).
+**Stop Condition:** PR opened with complete template + evidence, review responses logged.
+
+## Output Checklist
+- [ ] Issue comment + PR link.
+- [ ] Test/CI logs stored (screenshot/text).
+- [ ] Screenshots/gifs for UI changes.
+- [ ] Follow-up comment summarizing review updates.
+
+## Proof to Publish
+- Post PR link + learning thread on LinkedIn (include review shout-outs).
+- Add PR link + tests evidence to tracker/resume bullet.
+
+## Common Mistakes
+- Skipping templates or leaving checkboxes unchecked.
+- Pushing without tests/linters.
+- Resubmitting huge PRs instead of scoped fixes.
+- Ignoring reviewer questions or going silent.
+
+## Deep Dive
+
 ## Before You Start
 - Fork or branch from `main` (or `develop` if repo states).
 - Create an issue/comment to confirm scope.

@@ -1,4 +1,34 @@
+**Quick Nav:** [Start Here](../../START-HERE/00-intro.md) | [Index](../../INDEX.md) | [Proof Tracker](../../PROOF/portfolio-proof-tracker.md) | [Workbook](../../05-workbook/README.md)
+
 # Experience vs Proof-of-Work
+
+## Outcome (What you will get)
+- Ability to describe proof-of-work components without pretending to have job titles.
+- Checklist to turn every project/PR into a resume-ready proof block.
+- Examples of “bad vs good” statements to reuse in interviews.
+
+## Mission (Do this now)
+1. List 3 artifacts you already shipped; fill columns “Artifacts, Narratives, Feedback, Consistency” with links (30 min).
+2. Rewrite one resume bullet + LinkedIn highlight using good proof example format (25 min).
+3. Add “What went wrong / fix” section in each repo README this week (45 min).
+**Stop Condition:** Table filled for 3 artifacts and at least one resume/LinkedIn entry rewritten with proof language.
+
+## Output Checklist
+- [ ] Proof components table saved in repo/workbook.
+- [ ] Updated resume/LinkedIn bullet referencing metrics + links.
+- [ ] README sections describing failures + TODOs.
+
+## Proof to Publish
+- Post side-by-side screenshot “old vs new proof bullet” on LinkedIn; tag #buildinpublic.
+- Add table screenshot to tracker so mentors can review.
+
+## Common Mistakes
+- Listing tools without context or impact.
+- Hiding mistakes even though proof thrives on honesty.
+- Copying other people’s repo descriptions.
+- Forgetting to mention whether data is synthetic/demo.
+
+## Deep Dive
 
 ## Experience ≠ Years
 - Traditional experience = time spent at a company, reported by HR.
@@ -33,3 +63,9 @@
 - Do not fabricate fake clients or uses. If it is a demo, label it clearly.
 - Avoid copycat repos (fork → rename). Build derivative work only if you add clear value and credit sources.
 - Never commit confidential company data. Redact secrets and rotate keys.
+
+---
+### Navigation
+⬅️ Previous: [How Hiring Works](how-hiring-works.md)
+🏠 Home: [Freshers Guidebook](../../README.md)
+➡️ Next: [Set Up Your Public Proof](setup-your-public-proof.md)

@@ -1,5 +1,34 @@
 # Finding Good First Issues
 
+## Outcome (What you will get)
+- Repeatable method to filter repos and avoid dead projects.
+- Issue evaluation checklist ready to reuse each time you contribute.
+- Awareness of India-friendly communities where you can ask clarifying questions.
+
+## Mission (Do this now)
+1. Define learning goal + target stack; write in tracker (5 min).
+2. Use GitHub search + curated lists to shortlist 5 issues; record activity data per table below (30–40 min).
+3. Comment on one issue with plan/timeline and wait for maintainer acknowledgement (15 min).
+4. If repo looks dead, document why and pick next; share notes in tracker (10 min).
+**Stop Condition:** At least one active issue claimed with plan + ETA recorded.
+
+## Output Checklist
+- [ ] Repo/issue evaluation table (activity, response time, license).
+- [ ] Issue comment screenshot.
+- [ ] Tracker entry linking to claimed issue and next steps.
+
+## Proof to Publish
+- Share LinkedIn/Twitter mini-thread summarizing evaluation criteria + issue you picked.
+- Upload table screenshot to tracker for accountability.
+
+## Common Mistakes
+- Relying on “good first issue” label without checking activity.
+- Claiming issues you cannot run/test locally.
+- Ghosting maintainers after getting assigned.
+- DM’ing maintainers repeatedly when issue already has instructions.
+
+## Deep Dive
+
 ## Step 1: Define Your Learning Goal
 - Match issues to your roadmap (DevOps automation, MEAN UI bug, CLI tests). Random repos = random results.
 - Read [career path projects](../02-career-paths/devops/projects.md) and choose issues that prove the same skills.
