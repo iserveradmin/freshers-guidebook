@@ -2,7 +2,7 @@
 Action-first roadmap for Indian (and global) freshers to build public proof-of-work, survive code reviews, and talk to recruiters without faking experience.
 
 ## Start Here (Recommended)
-- [Follow the Start Here path](START-HERE/00-intro.md) in order—announce your sprint, set up proof stack, ship artifact, contribute to open source, send outreach, and run weekly retros. **Follow in order. Don’t explore randomly.**
+- [Follow the Start Here path](00-START-HERE/00-intro.md) in order—announce your sprint, set up proof stack, ship artifact, contribute to open source, send outreach, and run weekly retros. **Follow in order. Don’t explore randomly.**
 - [INDEX](INDEX.md) is your sitemap if you need to jump elsewhere without breaking the flow.
 
 ## Reference (Optional)

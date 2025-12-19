@@ -28,4 +28,4 @@
 - Not mentioning proof stack in applications; make it impossible to ignore.
 
 ## Deep Dive
-- Pair this mission with [weekly upgrade loop](../START-HERE/05-weekly-upgrade-loop.md) to stay accountable.
+- Pair this mission with [weekly upgrade loop](../00-START-HERE/05-weekly-upgrade-loop.md) to stay accountable.

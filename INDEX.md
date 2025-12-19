@@ -2,7 +2,7 @@
 High-level map so you can jump directly to any mission, path, or workbook page.
 
 ## Recommended Order
-1. [Start Here](START-HERE/00-intro.md)
+1. [Start Here](00-START-HERE/00-intro.md)
 2. [Missions](MISSIONS/M01-proof-stack.md)
 3. [Career Paths](02-career-paths/devops/roadmap.md)
 4. [Project Tickets](03-project-tickets/README.md)
@@ -10,12 +10,12 @@ High-level map so you can jump directly to any mission, path, or workbook page.
 6. [Workbook + Proof](05-workbook/README.md) / [Proof Tracker](PROOF/portfolio-proof-tracker.md)
 
 ## Start Here
-- [00 Intro](START-HERE/00-intro.md)
-- [01 Setup Proof](START-HERE/01-setup-proof.md)
-- [02 First Artifact](START-HERE/02-first-artifact.md)
-- [03 First Open Source PR](START-HERE/03-first-open-source-pr.md)
-- [04 First Outreach](START-HERE/04-first-outreach.md)
-- [05 Weekly Upgrade Loop](START-HERE/05-weekly-upgrade-loop.md)
+- [00 Intro](00-START-HERE/00-intro.md)
+- [01 Setup Proof](00-START-HERE/01-setup-proof.md)
+- [02 First Artifact](00-START-HERE/02-first-artifact.md)
+- [03 First Open Source PR](00-START-HERE/03-first-open-source-pr.md)
+- [04 First Outreach](00-START-HERE/04-first-outreach.md)
+- [05 Weekly Upgrade Loop](00-START-HERE/05-weekly-upgrade-loop.md)
 
 ## Reference (Optional)
 Use when you need context/clarity while running the Start Here sprint.

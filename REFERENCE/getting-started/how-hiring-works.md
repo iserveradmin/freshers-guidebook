@@ -1,4 +1,4 @@
-**Quick Nav:** [Start Here](../../START-HERE/00-intro.md) | [Index](../../INDEX.md) | [Proof Tracker](../../PROOF/portfolio-proof-tracker.md) | [Workbook](../../05-workbook/README.md)
+**Quick Nav:** [Start Here](../../00-START-HERE/00-intro.md) | [Index](../../INDEX.md) | [Proof Tracker](../../PROOF/portfolio-proof-tracker.md) | [Workbook](../../05-workbook/README.md)
 
 # How Hiring Works for Freshers
 

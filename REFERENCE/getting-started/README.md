@@ -1,4 +1,4 @@
-**Quick Nav:** [Start Here](../../START-HERE/00-intro.md) | [Index](../../INDEX.md) | [Proof Tracker](../../PROOF/portfolio-proof-tracker.md) | [Workbook](../../05-workbook/README.md)
+**Quick Nav:** [Start Here](../../00-START-HERE/00-intro.md) | [Index](../../INDEX.md) | [Proof Tracker](../../PROOF/portfolio-proof-tracker.md) | [Workbook](../../05-workbook/README.md)
 
 # Getting Started Foundations
 
@@ -9,7 +9,7 @@
 
 ## Mission (Do this now)
 1. Skim the summaries below (10 min) and note which topic is blocking you.
-2. Continue with [Start Here](../../START-HERE/00-intro.md) for action items; only pause to read a foundation when stuck (ongoing).
+2. Continue with [Start Here](../../00-START-HERE/00-intro.md) for action items; only pause to read a foundation when stuck (ongoing).
 3. Update your tracker with “Foundations reviewed” so mentors know what context you already covered (5 min).
 **Stop Condition:** You can describe in one sentence how Start Here + Getting Started complement each other.
 
@@ -25,10 +25,10 @@
 - Ignoring it completely, leading to repeated questions about mindset or ethics.
 - Mixing up Start Here (action) vs Getting Started (context); keep them complementary.
 
-## How this folder differs from START-HERE
-- **START-HERE** = six linear missions for the first week. Every page ends with hard deliverables (artifact, PR, outreach).
+## How this folder differs from 00-START-HERE
+- **00-START-HERE** = six linear missions for the first week. Every page ends with hard deliverables (artifact, PR, outreach).
 - **REFERENCE/getting-started** (this folder) = optional reference guides to explain *why* we focus on proof, how hiring works, and the 7-day schedule logic.
-- Use START-HERE to stay accountable, and dip into these pages when you need clarity on mindset, ethics, or hiring mechanics.
+- Use 00-START-HERE to stay accountable, and dip into these pages when you need clarity on mindset, ethics, or hiring mechanics.
 
 ## Files
 - [mindset](mindset.md): Move from course-hoarding to artifact shipping.
