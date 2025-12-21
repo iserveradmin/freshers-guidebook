@@ -1,5 +1,34 @@
 # AI Accelerators for DevOps
 
+## Outcome (What you will get)
+- Safe workflow for using AI to assist with scripts, YAML, and runbooks.
+- Prompt bank ready for daily automation tasks.
+- Checklist to document AI usage ethically.
+
+## Mission (Do this now)
+1. List three DevOps tasks you’ll automate with AI this week (CI config, Terraform review, postmortem draft) (10 min).
+2. Craft prompts referencing constraints and copy them into README or shared doc (20 min).
+3. Run generated output in sandbox cluster/repo; annotate what you changed manually (45–60 min).
+4. Document AI usage in PR/README and log verification steps (15 min).
+**Stop Condition:** At least one AI-assisted artifact shipped with verification + disclosure.
+
+## Output Checklist
+- [ ] Prompt bank added to repo/workbook.
+- [ ] Annotated diff showing manual fixes.
+- [ ] README/PR note describing AI assistance + validation.
+
+## Proof to Publish
+- Share LinkedIn post “How I used AI to speed up Terraform script” including before/after diff.
+- Add prompt + validation log to tracker.
+
+## Common Mistakes
+- Shipping AI-generated YAML without running `kubectl apply --dry-run` or tests.
+- Pasting secrets/logs into AI chats.
+- Claiming AI output as entirely yours; always disclose.
+- Copying licensing text blindly—verify compatibility.
+
+## Deep Dive
+
 ## Principles
 - **Co-pilot, not autopilot**: use AI to draft scripts/config, but verify in sandbox before merging.
 - **Traceability**: mention in README/PR if AI generated config (“Generated with GPT-4, reviewed manually”).

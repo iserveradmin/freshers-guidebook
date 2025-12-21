@@ -1,5 +1,34 @@
 # DevOps Tools Stack
 
+## Outcome (What you will get)
+- Prioritized list of tools to install/configure (free before paid).
+- Documentation habit for configs/dotfiles.
+- Awareness of ethical guardrails (no pirated software, disclose optional tools).
+
+## Mission (Do this now)
+1. Copy tool categories below into spreadsheet or README table (10 min).
+2. Mark each tool as `Ready`, `Install`, or `Optional` and note hardware needs (20 min).
+3. Install/configure missing essentials (Git, Docker, Terraform, Prometheus) this week (1–2 hrs).
+4. Publish setup instructions/dotfiles repo and share screenshot/video (30 min).
+**Stop Condition:** Audit complete, critical tools installed, documentation committed.
+
+## Output Checklist
+- [ ] Tool audit table committed.
+- [ ] Dotfiles/setup script repo link.
+- [ ] Public post outlining stack + cost.
+
+## Proof to Publish
+- Add “Current Tool Stack” section to proof stack README.
+- Record Loom showing terminal + dashboards; link in tracker.
+
+## Common Mistakes
+- Installing everything without learning use cases.
+- Hiding optional paid tools so others think purchases are required.
+- Forgetting to log hardware/internet constraints.
+- Using cracked software which breaks trust immediately.
+
+## Deep Dive
+
 ## Core
 - **OS**: Linux (Ubuntu, Fedora) or WSL2 on Windows. Learn shell built-ins, systemctl, journald.
 - **Editors**: VS Code + Dev Containers, Neovim (optional). Add YAML/Markdown lint extensions.

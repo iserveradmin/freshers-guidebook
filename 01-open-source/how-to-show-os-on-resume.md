@@ -1,5 +1,34 @@
 # How to Showcase Open Source Work
 
+## Outcome (What you will get)
+- Resume/LinkedIn patterns for referencing PRs with metrics.
+- Portfolio section blueprint linking repos, demos, and reviews.
+- Examples of strong bullets you can adapt.
+
+## Mission (Do this now)
+1. Export list of your past 3 OSS contributions (PR links, issues, reviews) (10 min).
+2. Write at least two bullets using formula below including metrics + proof (30 min).
+3. Update LinkedIn Featured + Experience entries referencing contributions (30 min).
+4. Add “Open Source” section to resume/portfolio pointing to PR numbers (30 min).
+**Stop Condition:** Resume + LinkedIn + portfolio each list at least one OSS proof link.
+
+## Output Checklist
+- [ ] Updated resume snippet screenshot.
+- [ ] LinkedIn Featured card screenshot.
+- [ ] Portfolio section with PR numbers.
+
+## Proof to Publish
+- Post carousels or text thread “How I show OSS on resume” linking to repo/PR.
+- Add artifacts to tracker/resume template for future updates.
+
+## Common Mistakes
+- Using vague statements (“Contributed to many repos”).
+- Listing contributions without proof/links.
+- Claiming maintainer titles without being added to org.
+- Forgetting to note context (docs/test vs feature) and metrics.
+
+## Deep Dive
+
 ## Resume Section Template
 ```
 Open Source

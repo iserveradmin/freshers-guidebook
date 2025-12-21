@@ -1,4 +1,35 @@
+**Quick Nav:** [Start Here](../../00-START-HERE/00-intro.md) | [Index](../../INDEX.md) | [Proof Tracker](../../PROOF/portfolio-proof-tracker.md) | [Workbook](../../05-workbook/README.md)
+
 # How Hiring Works for Freshers
+
+## Outcome (What you will get)
+- Recruiter vs hiring manager perspective summarized for reference.
+- Personalized signal checklist to plug into resume and tracker.
+- Awareness of ethical limits so you never oversell contributions.
+
+## Mission (Do this now)
+1. Spend 20 min noting current signals (projects, PRs, talks) under “Recruiter View” + “Hiring Manager View”.
+2. Map missing signals to specific missions or tickets (20 min).
+3. Update resume/LinkedIn summary with top two signals gained this week (30 min).
+4. Add “signals I am building next” section to tracker to keep you honest (10 min).
+**Stop Condition:** Resume/LinkedIn updated, tracker lists at least two signals you are pursuing next.
+
+## Output Checklist
+- [ ] Signal checklist (table or list) stored in repo/workbook.
+- [ ] Resume/LinkedIn summary referencing concrete signals.
+- [ ] Tracker entry describing upcoming signal-building tasks.
+
+## Proof to Publish
+- Share LinkedIn post: “Signals I’m building for recruiters/hiring managers” linking to proof stack.
+- Attach screenshot of updated resume snippet to tracker (blur personal data).
+
+## Common Mistakes
+- Assuming marks/certificates are signals—proof matters more.
+- Ignoring hiring manager concerns (runbooks, collaboration proof).
+- Copying other resumes without describing your actual artifacts.
+- Forgetting to ask permission before mentioning referrals or mentors.
+
+## Deep Dive
 
 ## Recruiter View
 - Recruiters scan hundreds of resumes in minutes. They search for **keywords** (React, Docker, REST) and **artifacts** (GitHub/portfolio links).
@@ -33,3 +64,9 @@
 - No fake client logos or "worked @" claims without employment letters.
 - If you build for NGOs or student clubs, get permission before sharing data or screenshots.
 - Disclose AI assistance clearly (“Drafted with ChatGPT, verified manually”).
+
+---
+### Navigation
+⬅️ Previous: [Mindset](mindset.md)
+🏠 Home: [Freshers Guidebook](../../README.md)
+➡️ Next: [Experience vs Proof](experience-vs-proof.md)

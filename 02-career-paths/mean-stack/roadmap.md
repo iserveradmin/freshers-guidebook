@@ -1,5 +1,33 @@
 # MEAN Stack Roadmap
 
+## Outcome (What you will get)
+- 4-phase MEAN plan with artifact at end of every phase (component gallery, API server, full-stack deployment, production readiness pack).
+- Linkable roadmap board to share publicly.
+- Clarity on when to integrate missions vs path work.
+
+## Mission (Do this now)
+1. Copy phases into your tracker/board and set target weeks (20 min).
+2. Assign tangible artifact per phase (component gallery repo, API server, full-stack demo, monitoring deck) (15 min).
+3. Post plan screenshot on LinkedIn for accountability (10 min).
+**Stop Condition:** Roadmap board done + artifacts assigned + announcement posted.
+
+## Output Checklist
+- [ ] Roadmap board screenshot.
+- [ ] Tracker entries referencing phase artifacts.
+- [ ] Accountability post link.
+
+## Proof to Publish
+- Add roadmap summary to portfolio “Learning Journey” section.
+- Link board in README so recruiters can track progress.
+
+## Common Mistakes
+- Jumping to advanced MEAN stacks without finishing fundamentals.
+- Overbuilding UI without API/DB artifacts.
+- Skipping deployment/monitoring steps.
+- Ignoring accessibility/performance metrics.
+
+## Deep Dive
+
 ## Phase 1: Core Web (Weeks 1–4)
 - HTML/CSS fundamentals, responsive layouts, accessibility basics.
 - Modern JavaScript (ES2020+), async patterns, fetch/axios.

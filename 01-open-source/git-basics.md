@@ -1,5 +1,34 @@
 # Git Basics for Proof Builders
 
+## Outcome (What you will get)
+- Git config + workflow ready for PRs (branching, rebasing, pushing, reviews).
+- Cheatsheet of commands to use during missions.
+- Documentation of safe practices (no secrets, no force-push unless asked).
+
+## Mission (Do this now)
+1. Configure Git user info + signing (10 min) and verify with `git config --list`.
+2. Initialize sample repo, create two branches, perform rebase + merge scenarios (30–45 min).
+3. Set up pre-push hook to run tests/lint for your main project (20 min).
+4. Document workflow in README “Git rituals” section for teammates (20 min).
+**Stop Condition:** Sample repo demonstrates branch workflow, hook installed, README updated.
+
+## Output Checklist
+- [ ] Git config screenshot (`git config --list | head`).
+- [ ] Demo repo with branches + command log.
+- [ ] Hook script committed/documented.
+
+## Proof to Publish
+- Record short Loom showing branching/rebase flow; add to tracker.
+- Share snippet of `git log --oneline --graph` on LinkedIn explaining workflow.
+
+## Common Mistakes
+- Using default `master` vs repo standard (`main`).
+- Pulling without understanding rebase/merge preference.
+- Forgetting to run tests locally.
+- Force pushing to shared branches.
+
+## Deep Dive
+
 ## Minimum Setup
 ```bash
 git config --global user.name "Your Name"

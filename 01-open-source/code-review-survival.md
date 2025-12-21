@@ -1,5 +1,34 @@
 # Code Review Survival Guide
 
+## Outcome (What you will get)
+- Framework for preparing PRs before requesting review.
+- Scripts for responding to feedback and documenting learnings.
+- Etiquette checklist that shows maturity to recruiters.
+
+## Mission (Do this now)
+1. Before next PR, run local lint/tests and attach logs (15 min).
+2. Add self-review comments on tricky sections explaining trade-offs (10 min).
+3. Respond to at least one review thread from another contributor this week (20 min).
+4. After your own review, document summary + learning in tracker (10 min).
+**Stop Condition:** One PR requested with self-review + logs, one peer review delivered, both logged.
+
+## Output Checklist
+- [ ] Self-review comments + PR link.
+- [ ] Test/log screenshot included in PR.
+- [ ] Tracker entry summarizing reviewer feedback + actions.
+
+## Proof to Publish
+- Share LinkedIn post “What I learned from review on PR#X” with screenshot.
+- Add quotes/feedback (with permission) to resume/portfolio.
+
+## Common Mistakes
+- Requesting review with failing CI or missing context.
+- Taking feedback personally or replying defensively.
+- Leaving threads unresolved after applying changes.
+- DM’ing maintainers for approvals; keep conversation in PR.
+
+## Deep Dive
+
 ## Before Requesting Review
 - Run lint/tests locally, attach output in PR.
 - Self-review: comment on tricky sections, describe trade-offs.

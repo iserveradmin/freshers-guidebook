@@ -1,5 +1,33 @@
 # MEAN Stack Open-Source Ideas
 
+## Outcome (What you will get)
+- Backlog of Angular/Node/Mongo contribution ideas mapped to real artifacts.
+- Steps for documenting tests, stories, localization, and middleware contributions.
+- Ethics for framework repos/CLAs.
+
+## Mission (Do this now)
+1. Select one idea from each section (Angular, Node, Mongo, QA) and match to live repos (20 min).
+2. File/claim issues describing scope + tests before coding (15 min).
+3. Schedule two contributions in tracker (docs + feature) (10 min).
+4. After merging, publish short write-up on what changed (20 min).
+**Stop Condition:** Two concrete OSS tasks in progress with issues linked.
+
+## Output Checklist
+- [ ] Idea table with repo + issue numbers.
+- [ ] Tracker entries logging scope + ETA.
+- [ ] Post-merge recap (blog/LinkedIn) for each contribution.
+
+## Proof to Publish
+- Share code snippets/screenshots showing UI/accessibility/CLI impact.
+- Add contributions to resume + LinkedIn using PR numbers.
+
+## Common Mistakes
+- Copying component code from premium templates without license.
+- Ignoring Angular CLI version compatibility.
+- Publishing localization strings without native speaker review.
+
+## Deep Dive
+
 ## Angular Ecosystem
 - Improve docs or schematics for Angular Material, NX, NGXS.
 - Fix accessibility issues (ARIA roles, keyboard navigation) in community dashboards.

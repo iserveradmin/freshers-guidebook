@@ -1,4 +1,33 @@
 # Beginner-Friendly Repositories
+
+## Outcome (What you will get)
+- Top-5 starter repos plus evaluation criteria to find more.
+- Understanding of category-specific expectations (docs, UI, DevOps, data).
+- Checklist to log why a repo is worth contributing to.
+
+## Mission (Do this now)
+1. Pick one category (Docs/UI/DevOps/Data) that matches your mission (5 min).
+2. Evaluate the “Top 5 starters” list below; record activity + onboarding requirements (20 min).
+3. Add two new repos you find via search to the table (20 min).
+4. Post in tracker/LinkedIn which repo you chose and why (15 min).
+**Stop Condition:** Table filled with at least 5 repos, chosen repo announced publicly.
+
+## Output Checklist
+- [ ] Repo evaluation table (Top 5 + two new finds).
+- [ ] Tracker entry referencing selected repo + mission alignment.
+- [ ] Public post or issue comment stating interest.
+
+## Proof to Publish
+- Share screenshot of table with #opensource #indiajobs so peers can pick along.
+- Update tracker weekly with repo health notes (last commit, reviews).
+
+## Common Mistakes
+- Chasing star counts without checking maintainer responsiveness.
+- Avoiding docs/testing tasks even though they’re fastest for trust-building.
+- Leaving evaluation tables private; share them for community feedback.
+- Copying lists without verifying license or contribution rules.
+
+## Deep Dive
 Curated categories to help you find welcoming projects. Always confirm activity before investing time.
 
 ## Documentation-First Projects
