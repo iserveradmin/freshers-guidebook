@@ -15,11 +15,11 @@ The following pages will be added as their videos and learning notes are prepare
 
 | Topic | Video |
 | --- | --- |
-| [Solve a Google coding interview question](03_How_to_solve_a_Google_coding_interview_question.md) | [Watch on YouTube](https://www.youtube.com/watch?v=Ti5vfu9arXQ) |
-| [Prepare for Google’s technical interview questions](02_How_to_prepare_for_a_Google_technical_interview.md) | [Watch on YouTube](https://www.youtube.com/watch?v=we7ba0slWrc) |
-| [Prepare for Google’s non-technical interview questions](04_How_to_prepare_for_Googles_non_technical_interview_questions.md) | [Watch on YouTube](https://www.youtube.com/watch?v=TPilhhzHTnU) |
-| [Google India mock system-design interview](05_Google_India_mock_system_design_interview.md) | [Watch on YouTube](https://www.youtube.com/watch?v=S1DvEdR0iUo) |
-| [Land a Google internship](06_How_to_land_a_Google_internship.md) | [Watch on YouTube](https://www.youtube.com/watch?v=KPD8C7c6P1) |
+| [Solve a Google coding interview question](03_How_to_solve_a_Google_coding_interview_question.md) | <a href="https://www.youtube.com/watch?v=Ti5vfu9arXQ" target="_blank" rel="noopener noreferrer">Watch on YouTube</a> |
+| [Prepare for Google’s technical interview questions](02_How_to_prepare_for_a_Google_technical_interview.md) | <a href="https://www.youtube.com/watch?v=we7ba0slWrc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a> |
+| [Prepare for Google’s non-technical interview questions](04_How_to_prepare_for_Googles_non_technical_interview_questions.md) | <a href="https://www.youtube.com/watch?v=TPilhhzHTnU" target="_blank" rel="noopener noreferrer">Watch on YouTube</a> |
+| [Google India mock system-design interview](05_Google_India_mock_system_design_interview.md) | <a href="https://www.youtube.com/watch?v=S1DvEdR0iUo" target="_blank" rel="noopener noreferrer">Watch on YouTube</a> |
+| [Land a Google internship](06_How_to_land_a_Google_internship.md) | <a href="https://www.youtube.com/watch?v=KPD8C7c6P1" target="_blank" rel="noopener noreferrer">Watch on YouTube</a> |
 | [Embedded SWE: system architecture interview](07_How_to_prepare_for_a_system_architecture_interview_for_embedded_SWE.md) | Video link to be added |
 | [Embedded SWE: coding interview](08_How_to_prepare_for_a_coding_interview_for_embedded_SWE.md) | Video link to be added |
 | [Google hiring process](09_Recruiter_tips_understanding_Googles_interview_process.md) | Video link to be added |

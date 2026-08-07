@@ -1,8 +1,8 @@
 # How to prepare for a Google technical interview
 
-[![Watch: How to prepare for Google’s technical interview questions](https://img.youtube.com/vi/we7ba0slWrc/hqdefault.jpg)](https://www.youtube.com/watch?v=we7ba0slWrc)
+<a href="https://www.youtube.com/watch?v=we7ba0slWrc" target="_blank" rel="noopener noreferrer"><img src="https://img.youtube.com/vi/we7ba0slWrc/hqdefault.jpg" alt="Watch: How to prepare for Google’s technical interview questions"></a>
 
-Watch first: [How to prepare for Google’s technical interview questions](https://www.youtube.com/watch?v=we7ba0slWrc).
+Watch first: <a href="https://www.youtube.com/watch?v=we7ba0slWrc" target="_blank" rel="noopener noreferrer">How to prepare for Google’s technical interview questions</a>.
 
 This guide turns the video transcript into a practical plan for a software-engineering interview. It is not a question bank and it does not guarantee an outcome. Your recruiter can tell you which areas matter most for your role and seniority.
 

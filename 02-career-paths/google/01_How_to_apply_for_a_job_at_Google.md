@@ -1,8 +1,8 @@
 # How to apply for a job at Google
 
-[![Watch: How to apply for a job at Google](https://img.youtube.com/vi/olScOTFtVW8/hqdefault.jpg)](https://www.youtube.com/watch?v=olScOTFtVW8&list)
+<a href="https://www.youtube.com/watch?v=olScOTFtVW8&amp;list" target="_blank" rel="noopener noreferrer"><img src="https://img.youtube.com/vi/olScOTFtVW8/hqdefault.jpg" alt="Watch: How to apply for a job at Google"></a>
 
-Watch first: [How to apply for a job at Google](https://www.youtube.com/watch?v=olScOTFtVW8&list).
+Watch first: <a href="https://www.youtube.com/watch?v=olScOTFtVW8&amp;list" target="_blank" rel="noopener noreferrer">How to apply for a job at Google</a>.
 
 Applying is not only pressing “Submit.” Your goal is to make it easy for a recruiter or hiring team to see which role you want, what you have built, and why your skills match that role.
 

@@ -1,3 +1,3 @@
 # Google India mock system-design interview
 
-[Watch on YouTube](https://www.youtube.com/watch?v=S1DvEdR0iUo)
+<a href="https://www.youtube.com/watch?v=S1DvEdR0iUo" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
